@@ -1,0 +1,8 @@
+[
+    {"godzina": "06:00", "temp": 3.5},
+    {"godzina": "08:00", "temp": null},
+    {"godzina": "10:00", "temp": -1.0},
+    {"godzina": "12:00", "temp": 0.0},
+    {"godzina": "14:00", "temp": null},
+    {"godzina": "16:00", "temp": 6.5}
+]
